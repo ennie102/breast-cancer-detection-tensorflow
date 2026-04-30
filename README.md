@@ -43,12 +43,6 @@ This project showcases my ability to:
 
 It serves as strong evidence of my growing expertise in **Machine Learning** and **Deep Learning** during my AI Software Development Learnership.
 
-### Future Improvements
-- Add data augmentation
-- Implement cross-validation
-- Deploy the model as a web app (Streamlit/Flask)
-- Add confusion matrix and classification report
-- Experiment with different architectures (ResNet, EfficientNet)
 
 ---
 
